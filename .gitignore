@@ -1,0 +1,226 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.example
+*.env
+.envrc
+
+# API Keys and credentials
+**/config/secrets.json
+**/config/credentials.json
+**/*key*.json
+**/*secret*.json
+**/*credential*.json
+**/*token*.json
+**/auth.json
+**/service-account*.json
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# Password files
+**/passwords.txt
+**/passwd
+**/*password*
+**/*pwd*
+
+# Database credentials
+**/database.yml
+**/db.yml
+**/config/database.yml
+
+# Claude and AI assistant files
+CLAUDE.md
+.claude/
+**/claude-*
+**/*claude*
+.anthropic/
+**/*.anthropic
+
+# SSH keys
+**/.ssh/
+**/id_rsa
+**/id_rsa.pub
+**/id_ed25519
+**/id_ed25519.pub
+
+# AWS credentials
+.aws/
+**/.aws/
+**/credentials
+**/config
+
+# Google Cloud
+**/gcloud/
+**/application_default_credentials.json
+**/service-account.json
+
+# Docker secrets
+**/docker-compose.override.yml
+**/docker-compose.prod.yml
+**/.dockerignore
+**/Dockerfile.prod
+
+# Kubernetes secrets
+**/*secret*.yaml
+**/*secret*.yml
+**/secrets/
+
+# Certificate files
+**/*.crt
+**/*.cer
+**/*.ca-bundle
+**/*.p7b
+**/*.p7s
+**/*.spc
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn/
+.pnp.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+.nyc_output/
+
+# IDE and editor files
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Local configuration files
+**/local.json
+**/local.yml
+**/local.yaml
+**/*.local.*
+
+# Test files with sensitive data
+**/test-data/
+**/fixtures/sensitive/
+**/test/fixtures/auth/
